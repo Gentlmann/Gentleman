@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdiasiis Mohamed Ibrahim | Data Analyst Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(90deg, #1e40af, #f97316);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .project-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-900">Gentleman<span class="text-orange-500">.</span></div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">Home</a>
+                <a href="about.html" class="hover:text-blue-600">About</a>
+                <a href="#projects" class="hover:text-blue-600 transition">Projects</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+            <a href="Abdiasiis,CV.pdf" class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition">Resume</a>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2">
+                <h2 class="text-blue-600 font-bold tracking-widest uppercase text-sm mb-4">Available for Work</h2>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-6">
+                    Abdiasiis Mohamed <span class="gradient-text">Ibrahim</span>
+                </h1>
+                <p class="text-xl text-slate-600 mb-8 leading-relaxed max-w-lg">
+                    Data Analyst | Business Intelligence Enthusiast. I analyze data to uncover insights, solve business problems, and support better decisions.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#projects" class="bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 shadow-lg">View My Projects</a>
+                    <a href="#contact" class="border-2 border-slate-200 px-8 py-4 rounded-xl font-bold hover:bg-slate-100">Contact Me</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center">
+                <div class="w-80 h-80 bg-blue-100 rounded-2xl rotate-3 flex items-center justify-center border-4 border-white shadow-2xl">
+                   <i data-lucide="bar-chart-3" class="w-32 h-32 text-blue-600 -rotate-3"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h3 class="text-center text-slate-400 font-semibold uppercase tracking-widest mb-10">Technical Toolkit</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-8 text-center">
+                <div class="p-4 grayscale hover:grayscale-0 transition cursor-default">
+                    <p class="font-bold text-slate-700 text-lg underline decoration-blue-500">SQL</p>
+                </div>
+                <div class="p-4 grayscale hover:grayscale-0 transition cursor-default">
+                    <p class="font-bold text-slate-700 text-lg underline decoration-blue-500">Python</p>
+                </div>
+                <div class="p-4 grayscale hover:grayscale-0 transition cursor-default">
+                    <p class="font-bold text-slate-700 text-lg underline decoration-blue-500">Power BI</p>
+                </div>
+                <div class="p-4 grayscale hover:grayscale-0 transition cursor-default">
+                    <p class="font-bold text-slate-700 text-lg underline decoration-blue-500">Tableau</p>
+                </div>
+                <div class="p-4 grayscale hover:grayscale-0 transition cursor-default">
+                    <p class="font-bold text-slate-700 text-lg underline decoration-blue-500">Excel</p>
+                </div>
+                <div class="p-4 grayscale hover:grayscale-0 transition cursor-default">
+                    <p class="font-bold text-slate-700 text-lg underline decoration-blue-500">Statistics</p>
+                </div>
+                <div class="p-4 grayscale hover:grayscale-0 transition cursor-default">
+                    <p class="font-bold text-slate-700 text-lg underline decoration-blue-500">Pandas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-6 bg-slate-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-4xl font-bold mb-4">Featured Projects</h2>
+                    <p class="text-slate-600">Transforming raw data into actionable business strategies.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="project-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100">
+                    <div class="h-48 bg-blue-900 flex items-center justify-center">
+                        <i data-lucide="pie-chart" class="text-white w-16 h-16 opacity-50"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-orange-500 uppercase">Business Analytics</span>
+                        <h4 class="text-xl font-bold mt-2 mb-3">Customer Segmentation Analysis</h4>
+                        <p class="text-slate-600 text-sm mb-4">Used RFM analysis to group 5,000+ customers, increasing retention by 15%.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-slate-100 px-3 py-1 rounded-full text-xs font-medium">Python</span>
+                            <span class="bg-slate-100 px-3 py-1 rounded-full text-xs font-medium">SQL</span>
+                        </div>
+                        <a href="project-detail.html" class="text-blue-600 font-bold flex items-center hover:underline">
+                            View Case Study <i data-lucide="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100">
+                    <div class="h-48 bg-blue-700 flex items-center justify-center">
+                        <i data-lucide="trending-up" class="text-white w-16 h-16 opacity-50"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-orange-500 uppercase">Financial Analytics</span>
+                        <h4 class="text-xl font-bold mt-2 mb-3">Investment Performance Dashboard</h4>
+                        <p class="text-slate-600 text-sm mb-4">End-to-end dashboard tracking stock portfolios and risk metrics.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-slate-100 px-3 py-1 rounded-full text-xs font-medium">Power BI</span>
+                            <span class="bg-slate-100 px-3 py-1 rounded-full text-xs font-medium">DAX</span>
+                        </div>
+                        <a href="financial-project.html" class="text-blue-600 font-bold flex items-center hover:underline">
+                            View Case Study <i data-lucide="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100">
+                    <div class="h-48 bg-orange-500 flex items-center justify-center">
+                        <i data-lucide="shopping-cart" class="text-white w-16 h-16 opacity-50"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-blue-900 uppercase">Marketing Analytics</span>
+                        <h4 class="text-xl font-bold mt-2 mb-3">E-commerce Sales Optimization</h4>
+                        <p class="text-slate-600 text-sm mb-4">Analyzing marketing spend vs ROI to optimize ad budget allocation.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="bg-slate-100 px-3 py-1 rounded-full text-xs font-medium">Tableau</span>
+                            <span class="bg-slate-100 px-3 py-1 rounded-full text-xs font-medium">Excel</span>
+                        </div>
+                        <a href="marketing-project.html" class="text-blue-600 font-bold flex items-center hover:underline">
+                            View Case Study <i data-lucide="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-20 bg-blue-900 text-white px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-4xl font-bold mb-6">Let's work together.</h2>
+                <p class="text-blue-200 mb-8 max-w-sm">I'm currently open to new opportunities and data projects. Let's talk about how I can help your team.</p>
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-4">
+                        <i data-lucide="mail" class="text-orange-400"></i>
+                        <span>abdiasiis.mohamed@email.com</span>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <i data-lucide="linkedin" class="text-orange-400"></i>
+                        <span>linkedin.com/in/abdiasiis-mohamed</span>
+                    </div>
+                </div>
+            </div>
+            <form class="bg-white p-8 rounded-2xl text-slate-900 shadow-xl">
+                <div class="mb-4">
+                    <label class="block text-sm font-bold mb-2">Name</label>
+                    <input type="text" class="w-full border-slate-200 border-2 rounded-lg p-3 focus:border-blue-500 outline-none">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-sm font-bold mb-2">Email</label>
+                    <input type="email" class="w-full border-slate-200 border-2 rounded-lg p-3 focus:border-blue-500 outline-none">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-sm font-bold mb-2">Message</label>
+                    <textarea rows="4" class="w-full border-slate-200 border-2 rounded-lg p-3 focus:border-blue-500 outline-none"></textarea>
+                </div>
+                <button class="w-full bg-orange-500 text-white font-bold py-3 rounded-lg hover:bg-orange-600 transition">Send Message</button>
+            </form>
+        </div>
+        <div class="mt-20 pt-8 border-t border-blue-800 text-center text-blue-300 text-sm">
+            © 2026 Abdiasiis Mohamed Ibrahim. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
